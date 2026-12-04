@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Veyl Drift — a space exploration game</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #05070f;
+      overflow: hidden;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #f8fafc;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      background: #05070f;
+      touch-action: none;
+      cursor: crosshair;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <p id="status" class="sr-only" role="status" aria-live="polite">Veyl Drift loaded. Press Enter to start exploration.</p>
+  <canvas id="game" aria-label="Veyl Drift 2D star map exploration canvas: pilot survey skiff Kestrel, scan 5 planets, collect ore, manage fuel, dodge asteroids." role="img"></canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
